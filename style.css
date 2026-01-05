@@ -3,22 +3,38 @@
     font-family: sans-serif;
 }
 
-.shrek img{
-        border: 2px solid black;
+.carte-perso{
+    border: 10px solid black;
+    display: inline-block;
 
-    display: block;
-    width: 500px;
-    margin: 0 auto;
+    padding: 20px;
+
 }
 
-span{
-    display: block;
-    width: 500px;
-    margin: 0 auto;
+.nom-perso{
+    width:100px;
+    margin:0 auto;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 16px;
 }
-.shrek p{
-    font-size:40px;
+
+.carte-perso img{
+    display: block;
+    width: 300px;
+    height:auto;
+    margin: 0 10px;
+ 
+}
+
+.description{
+    width: 300px;
+    margin:12px 0 ;
+    text-align: center;
+}
+
+button{
+    display:block;
     margin: 0 auto;
-    width: 1000px;
-    margin-bottom: 30px;
+    padding:8px;
 }
