@@ -1,8 +1,16 @@
 *{
     box-sizing: border-box;
     font-family: sans-serif;
+    margin:0;
+
 }
 
+h1{
+    padding:30px;
+    background-color: rgb(139, 138, 159);
+    text-align:center;
+    text-transform:uppercase;
+}
 .carte-perso{
     border: 10px solid black;
     display: inline-block;
@@ -43,7 +51,7 @@
     width: 330px;
     margin:12px 0 ;
     text-align: left;
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family:  Arial, sans-serif;
     font-size: 20px;
     font-weight: bold;
 }
@@ -85,3 +93,30 @@ button{
 
 }
 
+/*fiona*/
+
+.fiona.carte-perso{
+    background-color: rgba(137, 131, 137, 0.709);
+}
+
+.fiona .nom-perso{
+    font-size:25px;
+    font-family: cursive;
+    font-weight: bold;
+    color: rgb(135, 25, 219);
+}
+
+.fiona img{
+    border: 4mm ridge  rgb(135, 25, 219);
+
+}
+
+.fiona .description{
+    color:rgb(204, 34, 201);
+}
+
+.fiona button{
+    color:rgb(255, 255, 255);
+    background-color: rgb(135, 25, 219);
+    border: 2px solid rgb(135, 25, 219);
+}
