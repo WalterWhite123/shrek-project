@@ -16,7 +16,7 @@ h1{
     display: inline-block;
 
     padding: 0px;
-    margin:40px;
+    margin:30px 60px;
 
    
 
@@ -120,4 +120,31 @@ button{
     color:rgb(255, 255, 255);
     background-color: rgb(135, 25, 219);
     border: 2px solid rgb(135, 25, 219);
+}
+
+
+/*enfant de shrek */
+
+.shrek-kids .nom-perso{
+    font-size:25px;
+    color:rgb(12, 12, 201);
+    background-color: orange;
+    text-transform: uppercase;
+
+}
+.shrek-kids img{
+    border: 4mm ridge  rgb(12, 12, 201);
+    margin: 0 15px;
+}
+.shrek-kids .description{
+    color:rgb(12, 12, 201);
+    background-color: orange;
+    
+}
+
+.shrek-kids button{
+    color:white;
+    background-color: rgb(12, 12, 201);
+    border: 2px solid rgb(12, 12, 201);
+
 }
