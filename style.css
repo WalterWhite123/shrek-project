@@ -9,14 +9,20 @@
 
     padding: 20px;
     margin:40px;
+
+   
+
 }
 
 .nom-perso{
-    width:120px;
+    width:200px;
     margin:0 auto;
     text-align: center;
     margin-bottom: 5px;
-    font-size: 16px;
+    font-size: 20px;
+    font-weight: bold;
+
+    text-transform: uppercase;
 }
 
 .carte-perso img{
@@ -34,14 +40,48 @@
 }
 
 .description{
-    width: 300px;
+    width: 330px;
     margin:12px 0 ;
-    text-align: center;
+    text-align: left;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 button{
     display:block;
     margin: 0 auto;
-    padding:8px;
+    padding:13px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Style each card */
+
+/*shrek*/
+.shrek.carte-perso{
+    background-color: #7d931c;
+}
+
+.shrek .nom-perso{
+    font-size:25px;
+    color:rgb(0, 0, 0);
+    text-transform: uppercase;
+
+}
+.shrek img{
+    border: 4mm ridge  saddlebrown;
+}
+.shrek .description{
+    color:white
+    
+}
+
+.shrek button{
+    color:white;
+    background-color: saddlebrown;
+    border: 2px solid saddlebrown;
+
 }
 
