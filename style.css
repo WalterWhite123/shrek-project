@@ -8,11 +8,11 @@
     display: inline-block;
 
     padding: 20px;
-
+    margin:40px;
 }
 
 .nom-perso{
-    width:100px;
+    width:120px;
     margin:0 auto;
     text-align: center;
     margin-bottom: 5px;
@@ -27,6 +27,12 @@
  
 }
 
+#shrek-kids{
+    display: inline-block;
+    width: 300px;
+    height: 300px;
+}
+
 .description{
     width: 300px;
     margin:12px 0 ;
@@ -38,3 +44,4 @@ button{
     margin: 0 auto;
     padding:8px;
 }
+
